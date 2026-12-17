@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Superstore Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+
+  <script src="https://cdn.amcharts.com/lib/5/xy.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/percent.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/radar.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/hierarchy.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/geodata/worldLow.js"></script>
+
+  <script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="page-header">
+    <h1>Global Superstore Dashboard</h1>
+    <p>Sales, profit, shipping and returns across 7 markets, 2011&ndash;2014</p>
+  </header>
+
+  <nav class="filter-bar" aria-label="Global filters">
+    <div class="filter-group">
+      <label for="yearFilter">Year</label>
+      <select id="yearFilter">
+        <option value="">All</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label for="marketFilter">Market</label>
+      <select id="marketFilter">
+        <option value="">All</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label for="categoryFilter">Category</label>
+      <select id="categoryFilter">
+        <option value="">All</option>
+      </select>
+    </div>
+
+    <button id="resetFilters" type="button">Reset</button>
+  </nav>
+
+  <main class="dashboard">
+
+    <section class="chart-card wide tall">
+      <h2>Profit by Country</h2>
+      <div id="mapChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card tall">
+      <h2>Sales and Profit by Market</h2>
+      <div id="marketChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card wide">
+      <h2>Monthly Sales Trend</h2>
+      <div id="lineChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Sales by Category</h2>
+      <div id="treemapChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Top 10 Loss-Making Products</h2>
+      <div id="lossChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Discount vs Profit</h2>
+      <div id="scatterChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Seasonality (Year x Month)</h2>
+      <div id="heatmapChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Shipping Mode by Order Priority</h2>
+      <div id="shippingChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Top 10 Customers</h2>
+      <div id="customersChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Sales by Segment</h2>
+      <div id="segmentsChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card wide">
+      <h2>Returned Orders by Market</h2>
+      <div id="returnsChart" class="chart-container"></div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Target Achievement</h2>
+      <div id="gaugeChart" class="chart-container"></div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    DSAI 203 &ndash; Data Integration &amp; Visualization project &middot; Data: Global Superstore (public dataset) plus synthetic targets, expenses and staff
+  </footer>
+
+</body>
+</html>
