@@ -138,10 +138,10 @@ The main goal of this project is to demonstrate how data processing, database ma
 ## 📸 Dashboard Preview
 
 ### Main Dashboard
-![Dashboard Overview](dashboard-overview.webp)
+![Dashboard Overview](dashboard-details.webp.png)
 
 ### Detailed Analytics
-![Dashboard Details](dashboard-details.webp)
+![Dashboard Details](dashboard-details.webp.png)
 
 
 ---
