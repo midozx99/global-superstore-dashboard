@@ -134,6 +134,16 @@ The dataset is processed and stored in a structured SQLite database for efficien
 
 The main goal of this project is to demonstrate how data processing, database management, backend development, and interactive visualization can work together to create a practical business intelligence dashboard.
 
+
+## 📸 Dashboard Preview
+
+### Main Dashboard
+![Dashboard Overview](dashboard-overview.webp)
+
+### Detailed Analytics
+![Dashboard Details](dashboard-details.webp)
+
+
 ---
 
 **Developed as a Data Analytics & Visualization Project.**
